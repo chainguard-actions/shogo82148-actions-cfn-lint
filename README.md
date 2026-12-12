@@ -47,6 +47,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v4.88.0 | [`v4.88.0`](https://github.com/chainguard-actions/shogo82148-actions-cfn-lint/tree/v4.88.0) | [`c7cce13`](https://github.com/shogo82148/actions-cfn-lint/commit/c7cce13664a8a1c8eb69c9dc15c8ed1a02457e0c) | [`HARDENING.md`](https://github.com/chainguard-actions/shogo82148-actions-cfn-lint/blob/v4.88.0/HARDENING.md) |
 | v4.88.1 | [`v4.88.1`](https://github.com/chainguard-actions/shogo82148-actions-cfn-lint/tree/v4.88.1) | [`270c1a9`](https://github.com/shogo82148/actions-cfn-lint/commit/270c1a9c3d02d0bcfef22c516e4f3c9b6ab0c547) | [`HARDENING.md`](https://github.com/chainguard-actions/shogo82148-actions-cfn-lint/blob/v4.88.1/HARDENING.md) |
 | v4.89.0 | [`v4.89.0`](https://github.com/chainguard-actions/shogo82148-actions-cfn-lint/tree/v4.89.0) | [`edf831e`](https://github.com/shogo82148/actions-cfn-lint/commit/edf831e19522f3408027a5b0e8c72384832bb380) | [`HARDENING.md`](https://github.com/chainguard-actions/shogo82148-actions-cfn-lint/blob/v4.89.0/HARDENING.md) |
+| v4.90.0 | [`v4.90.0`](https://github.com/chainguard-actions/shogo82148-actions-cfn-lint/tree/v4.90.0) | [`2281e48`](https://github.com/shogo82148/actions-cfn-lint/commit/2281e48f53528002fef6af3eef36f74449f77716) | [`HARDENING.md`](https://github.com/chainguard-actions/shogo82148-actions-cfn-lint/blob/v4.90.0/HARDENING.md) |
 
 ## Privacy
 
